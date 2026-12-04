@@ -10,6 +10,7 @@ Projeto que reconhece as mãos e conta os dedos do usuário através da webcam.
 - Uso das bibliotecas cv2 e mediapipe
 - Acesso à webcam 
 - Contagem de elementos na imagem com base em sua posição
+- Criação de ambientes virtuais através do venv
 
 ## ⚙️ Funcionalidades
 - Reconhece e rastreia pontos da mão do usuário
@@ -17,8 +18,9 @@ Projeto que reconhece as mãos e conta os dedos do usuário através da webcam.
 
 
 ## 🛠️ Stack
-- Python
-- Bibliotecas cv2 e mediapipe
+- Python 3.12.10
+- Bibliotecas OpenCV e MediaPipe
+- Módulo venv
 
 ## 🚀 Deploy
 1. Clone ou baixe este repositório.
