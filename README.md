@@ -13,8 +13,8 @@ Projeto que reconhece as mãos e conta os dedos do usuário através da webcam.
 - Criação de ambientes virtuais através do venv
 
 ## ⚙️ Funcionalidades
-- Reconhece e rastreia pontos da mão do usuário
-- Faz a contagem de dedos levantados na mão
+- Reconhece e rastreia pontos de cada mão do usuário
+- Faz a contagem de dedos levantados na mão esquerda e direita
 
 
 ## 🛠️ Stack

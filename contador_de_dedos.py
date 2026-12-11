@@ -80,7 +80,7 @@ while True:
 
     hand_landmarks = results.multi_hand_landmarks
 
-    handeness = results.multi_handeness
+    handeness = results.multi_handedness
 
     draw_hand_landmarks(image, hand_landmarks)
 
